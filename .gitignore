@@ -1,0 +1,12 @@
+.venv/
+.env
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+data/tts_cache/
+data/chat_history.jsonl
+data/voice_prefs.json
+data/supabase_pending.jsonl
+data/models/
